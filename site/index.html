@@ -173,6 +173,14 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
   .scene{aspect-ratio:auto;height:440px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Gamme à cinq applis */
+.range{grid-template-columns:repeat(5,minmax(0,1fr))}
+.range .prod{padding:22px}
+.range .prod h3{font-size:21px}
+@media(max-width:1100px){.range{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.range{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.range{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -344,7 +352,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
   <div class="wrap">
     <div class="head">
       <h2>La gamme Soryna.</h2>
-      <p>Quatre outils de coaching, une même charte. Soryna Analyse te dit quels moments revoir, tu les notes avec Review pendant la VOD, et les reviews s'importent dans la fiche de l'élève avec Soryna Suivi.</p>
+      <p>Cinq outils de coaching, une même charte. Soryna Analyse te dit quels moments revoir, tu les notes avec Review pendant la VOD, Soryna Map t'aide à les expliquer sur la carte, et les reviews s'importent dans la fiche de l'élève avec Soryna Suivi.</p>
     </div>
     <div class="range">
       <a class="prod" href="https://blayto35.github.io/soryna-team-builder/" style="--c:#8b7cff">
@@ -369,6 +377,12 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
         <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg>
         <h3>Soryna <em>Analyse</em></h3>
         <p>Analyse les parties via l'API Riot et classe les moments à revoir en priorité.</p>
+        <span class="go">Voir le site →</span>
+      </a>
+      <a class="prod" href="https://blayto35.github.io/soryna-map/" style="--c:#2ee6a6">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg>
+        <h3>Soryna <em>Map</em></h3>
+        <p>Le tableau tactique : pions, vagues, wards et flèches sur la Faille, étape par étape.</p>
         <span class="go">Voir le site →</span>
       </a>
     </div>
