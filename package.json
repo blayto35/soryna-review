@@ -1,0 +1,45 @@
+{
+  "name": "soryna-review",
+  "productName": "Soryna Review",
+  "version": "1.0.0",
+  "description": "Outil de coaching League of Legends : prise de notes horodatées en overlay et résumé de fin de partie.",
+  "main": "src/main.js",
+  "author": "Soryna",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/summary.test.js",
+    "mock-lol": "node test/mock-lol.js",
+    "dist": "electron-builder --win nsis portable --x64 --publish never"
+  },
+  "build": {
+    "appId": "com.soryna.review",
+    "productName": "Soryna Review",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "SorynaReview-Setup.exe"
+    },
+    "portable": {
+      "artifactName": "SorynaReview-Portable.exe"
+    },
+    "publish": null
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "selfsigned": "^5.5.0"
+  },
+  "repository": "https://github.com/blayto35/soryna-review"
+}

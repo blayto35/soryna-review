@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Soryna Review — Overlay</title>
+  <link rel="stylesheet" href="overlay.css" />
+</head>
+<body>
+  <div id="root">
+    <div class="bar">
+      <span id="dot" class="dot"></span>
+      <div id="clock" class="clock mono" title="">00:00</div>
+      <div class="bar-info">
+        <div id="src" class="src">Recherche de la partie…</div>
+        <div id="who" class="who"></div>
+      </div>
+      <div class="spacer"></div>
+      <span id="count" class="count" title="Notes">0</span>
+      <button id="btn-note" class="btn-note" title="Nouvelle note">+ Noter</button>
+      <button id="btn-end" class="btn-icon" title="Terminer la review">⏹</button>
+    </div>
+
+    <div id="manual" class="manual hidden">
+      <button id="m-play" class="btn-mini">▶ Chrono</button>
+      <span class="m-label">Régler</span>
+      <input id="m-set" class="m-input mono" placeholder="mm:ss" />
+      <button id="m-apply" class="btn-mini">OK</button>
+    </div>
+
+    <div id="last" class="last hidden"></div>
+    <div id="hint" class="hint"></div>
+
+    <div id="confirm" class="confirm hidden">
+      <span>Terminer la review et générer le résumé ?</span>
+      <div class="confirm-actions">
+        <button id="c-no" class="btn-mini">Annuler</button>
+        <button id="c-yes" class="btn-mini danger">Terminer</button>
+      </div>
+    </div>
+
+    <div id="panel" class="panel hidden">
+      <div class="panel-head">
+        <span>Nouvelle note</span>
+        <div class="time-adj">
+          <button class="btn-mini" data-adj="-5">−5s</button>
+          <span id="n-time" class="n-time mono">00:00</span>
+          <button class="btn-mini" data-adj="5">+5s</button>
+        </div>
+      </div>
+
+      <div class="section" data-step="tag">
+        <div class="label"><b>1</b> Tag</div>
+        <div id="tags" class="grid grid-tags"></div>
+      </div>
+      <div class="section" data-step="gravity">
+        <div class="label"><b>2</b> Gravité</div>
+        <div id="gravities" class="grid grid-grav"></div>
+      </div>
+      <div class="section" data-step="player">
+        <div class="label"><b>3</b> Joueur</div>
+        <div id="players" class="grid grid-players"></div>
+      </div>
+      <div class="section" data-step="comment">
+        <div class="label"><b id="comment-num">3</b> Commentaire <span class="opt">(optionnel)</span></div>
+        <input id="n-comment" class="comment" maxlength="500" placeholder="Ex. back sans regarder la vague…" />
+      </div>
+
+      <div class="panel-foot">
+        <span><kbd>Entrée</kbd> valider</span>
+        <span><kbd>Échap</kbd> annuler</span>
+        <span><kbd>⌫</kbd> retour</span>
+        <span><kbd>←</kbd><kbd>→</kbd> ±5s</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="overlay.js"></script>
+</body>
+</html>
