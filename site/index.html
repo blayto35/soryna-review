@@ -4,17 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soryna Review</title>
-<meta name="claude:search" content="Site de présentation de Soryna Review, une application Windows de coaching League of Legends. On y découvre l'overlay qui note les erreurs au timing exact de la game, les modes Solo et Équipe, le résumé en 3 points clés, puis on télécharge l'installeur. Page sombre façon landing page de jeu, avec une scène nocturne illustrée et des aperçus de l'interface.">
+<meta name="claude:search" content="Site de présentation de Soryna Review, une application Windows de coaching League of Legends. On y découvre l'overlay qui note les erreurs au timing exact de la game, les modes Solo et Équipe, le résumé en 3 points clés, puis on télécharge l'installeur. Page sombre à la charte Blayto · Soryna, accent cyan, façon landing page de jeu, avec une scène nocturne illustrée et des aperçus de l'interface.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
-:root{color-scheme:dark;--bg:#0b0e16;--bg2:#111522;--card:#161b2b;--line:#272f47;--ink:#eef1f8;--mute:#9aa3bd;--vio:#8b5cf6;--cy:#22d3ee;--red:#ef4444;--org:#fb923c;--yel:#facc15}
+@font-face{font-family:"Chakra Petch";font-weight:600;font-display:swap;src:url(fonts/chakra-petch-600.woff2) format("woff2")}
+@font-face{font-family:"Chakra Petch";font-weight:700;font-display:swap;src:url(fonts/chakra-petch-700.woff2) format("woff2")}
+/* Charte Blayto · Soryna — accent Soryna Review : cyan */
+:root{color-scheme:dark;--bg:#0b0b10;--bg2:#101017;--card:#16161f;--card2:#1d1d29;--line:#262633;--ink:#f3f2ee;--soft:#d6d5de;--mute:#9b9aa8;--cy:#22d3ee;--on:#0b0b10;--volt:#c8ff2e}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Chakra Petch",Barlow,sans-serif;line-height:1.05;margin:0;font-weight:700}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;line-height:1.05;margin:0;font-weight:700}
 h1{font-size:clamp(34px,5vw,54px)}
 h2{font-size:clamp(28px,3.6vw,42px)}
 h3{font-size:20px}
@@ -23,19 +27,22 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 .band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .mute{color:var(--mute)}
-kbd{display:inline-block;min-width:26px;padding:2px 8px;border-radius:7px;text-align:center;background:#1d2336;border:1px solid var(--line);border-bottom-width:3px;font:700 14px/1.4 Consolas,ui-monospace,monospace;color:var(--ink)}
+kbd{display:inline-block;min-width:26px;padding:2px 8px;border-radius:7px;text-align:center;background:var(--card2);border:1px solid var(--line);border-bottom-width:3px;font:700 14px/1.4 Consolas,ui-monospace,monospace;color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:12px;font-weight:700;font-size:17px;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .12s,filter .12s}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
-.dl{background:var(--vio);border-color:var(--vio);color:#fff;box-shadow:0 10px 30px -10px var(--vio)}
+.dl{background:var(--cy);border-color:var(--cy);color:var(--on)}
 .dl:hover{filter:brightness(1.12)}
 .dl small{font-weight:500;opacity:.85;font-size:14px}
 
 /* Navigation */
-nav{position:sticky;top:0;z-index:5;background:rgba(11,14,22,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:#0b0b10e0;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px "Chakra Petch",sans-serif}
-.mark{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--vio);color:#fff;font-size:18px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 20px "Chakra Petch",sans-serif;letter-spacing:1px}
+.mark{width:30px;height:30px;fill:var(--cy);flex:none}
+.sig{display:inline-flex;align-items:center;gap:7px}
+.sig strong{color:var(--ink);font:700 14px "Chakra Petch",sans-serif;letter-spacing:2px}
+.bmark{width:16px;height:16px;fill:var(--volt)}
 .logo em{color:var(--cy);font-style:normal}
 nav .links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 nav .links a{text-decoration:none;color:var(--mute);font-weight:600}
@@ -45,22 +52,22 @@ nav .btn{min-height:40px;padding:8px 18px;font-size:15px}
 /* Hero */
 .hero{position:relative;padding-top:clamp(36px,5vw,72px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero p.lead{font-size:19px;color:#c7cde0;margin:20px 0 28px;max-width:34em}
+.hero p.lead{font-size:19px;color:var(--soft);margin:20px 0 28px;max-width:34em}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:var(--mute);font-size:15px}
 .facts b{color:var(--ink)}
 .scene{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/11;box-shadow:0 30px 80px -30px #000}
 .scene svg.bg{position:absolute;inset:0;width:100%;height:100%}
-.scene .note{position:absolute;bottom:12px;right:14px;font-size:13px;color:#c9d2ea;opacity:.8}
+.scene .note{position:absolute;bottom:12px;right:14px;font-size:13px;color:var(--soft);opacity:.8}
 
 /* Overlay mock (reprend l'interface réelle) */
-.ov{position:absolute;left:4%;top:6%;width:min(330px,62%);background:rgba(12,15,25,.94);border:1px solid rgba(139,92,246,.6);border-radius:14px;font-size:13px;overflow:hidden}
+.ov{position:absolute;left:4%;top:6%;width:min(330px,62%);background:#0b0b10f2;border:1px solid #22d3ee99;border-radius:14px;font-size:13px;overflow:hidden}
 .ov .bar{display:flex;align-items:center;gap:8px;padding:9px 10px}
-.ov .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e;flex:none}
-.ov .clk{font:700 21px Consolas,monospace}
+.ov .dot{width:9px;height:9px;border-radius:50%;background:#3ccf8e;box-shadow:0 0 8px #3ccf8e;flex:none}
+.ov .clk{font:700 23px "Chakra Petch",sans-serif;letter-spacing:1px}
 .ov .src{font-size:13px;color:var(--mute);line-height:1.2;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ov .n{background:rgba(139,92,246,.25);color:#c4b5fd;border-radius:10px;padding:1px 8px;font-weight:800}
-.ov .add{background:var(--vio);border-radius:8px;padding:4px 9px;font-weight:700;white-space:nowrap}
+.ov .n{background:#22d3ee22;color:var(--cy);border-radius:10px;padding:1px 8px;font-weight:800}
+.ov .add{background:var(--cy);color:var(--on);border-radius:8px;padding:4px 9px;font-weight:700;white-space:nowrap}
 .ov .pan{border-top:1px solid var(--line);padding:9px 10px}
 .ov .lab{font-size:13px;color:var(--mute);margin:6px 0 5px;font-weight:600}
 .ov .lab b{color:var(--cy)}
@@ -69,29 +76,29 @@ nav .btn{min-height:40px;padding:8px 18px;font-size:15px}
 .ov .o{border:1px solid var(--line);border-radius:7px;padding:3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:6px;align-items:center}
 .ov .o i{width:8px;height:8px;border-radius:50%;flex:none}
 .ov .sel{border-color:var(--c);background:color-mix(in srgb,var(--c) 22%,transparent)}
-.ov .cm{border:1px solid var(--vio);border-radius:7px;padding:5px 8px;color:#dfe3f0}
+.ov .cm{border:1px solid var(--cy);border-radius:7px;padding:5px 8px;color:var(--ink)}
 .ov .cm::after{content:"";display:inline-block;width:1px;height:13px;background:#fff;margin-left:2px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.ov .t{color:var(--cy);font:800 15px Consolas,monospace}
+.ov .t{color:var(--cy);font:700 16px "Chakra Petch",sans-serif}
 
 /* Sections */
 .head{max-width:44em;margin-bottom:clamp(28px,4vw,48px)}
-.head p{margin-top:14px;color:#c7cde0;font-size:18px}
+.head p{margin-top:14px;color:var(--soft);font-size:18px}
 .feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
 .feat h3{margin-bottom:10px}
-.feat p{color:#c0c7da}
-.feat .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;background:#1f2540}
+.feat p{color:var(--soft)}
+.feat .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;background:#22d3ee1a}
 .feat .ic svg{width:24px;height:24px;stroke:var(--cy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 .alt{background:var(--bg2);border-block:1px solid var(--line)}
 .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:s}
 .step{position:relative;padding:22px 18px 0 0}
 .step::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--line)}
-.step:first-child::before{background:var(--vio)}
+.step:first-child::before{background:var(--cy)}
 .step .k{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
 .step h3{font-size:18px;margin-bottom:6px}
-.step p{color:#c0c7da;font-size:16px}
+.step p{color:var(--soft);font-size:16px}
 
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
 .tag{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px 7px 8px;font-weight:600}
@@ -99,45 +106,47 @@ nav .btn{min-height:40px;padding:8px 18px;font-size:15px}
 .tag i{width:10px;height:10px;border-radius:50%}
 
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.msg{background:#1e1f2b;border:1px solid var(--line);border-radius:16px;padding:20px 22px;font-size:16px}
+.msg{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;font-size:16px}
 .msg .who{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.msg .av{width:38px;height:38px;border-radius:50%;background:var(--vio);display:grid;place-items:center;font:700 16px "Chakra Petch"}
-.msg .who b{color:#c4b5fd}
+.msg .av{width:38px;height:38px;border-radius:10px;background:var(--card);display:grid;place-items:center}
+.msg .av svg{width:22px;height:22px;fill:var(--cy)}
+.msg .who b{color:var(--cy)}
 .msg ol{margin:10px 0 0;padding-left:22px;display:grid;gap:12px}
-.msg li{color:#dcdfea}
+.msg li{color:var(--soft)}
 .msg li em{color:var(--mute);font-style:normal;display:block}
-.msg .ex{color:#c4b5fd}
+.msg .ex{color:var(--cy)}
 .sample{font-size:13px;color:var(--mute);margin-top:10px}
 .points{display:grid;gap:18px;margin-top:24px}
 .points div{display:flex;gap:14px}
-.points b.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--vio);display:grid;place-items:center;font-family:"Chakra Petch"}
+.points b.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--cy);color:var(--on);display:grid;place-items:center;font-family:"Chakra Petch"}
 
 .modes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
 .mode{border-radius:18px;padding:28px;border:1px solid var(--line);background:var(--card)}
-.mode.s{border-top:4px solid var(--vio)}.mode.e{border-top:4px solid var(--cy)}
+.mode.s,.mode.e{border-top:4px solid var(--cy)}
 .mode h3{font-size:26px;margin-bottom:10px}
-.mode ul{margin:14px 0 0;padding-left:20px;color:#c0c7da;display:grid;gap:6px}
+.mode ul{margin:14px 0 0;padding-left:20px;color:var(--soft);display:grid;gap:6px}
 .roles{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
-.roles span{background:#1f2540;border-radius:8px;padding:4px 10px;font-size:14px;font-weight:600}
+.roles span{background:var(--card2);border-radius:8px;padding:4px 10px;font-size:14px;font-weight:600}
 .roles span b{color:var(--cy);margin-right:5px}
 
-.download{background:var(--vio);color:#fff}
+.download{background:var(--cy);color:var(--on)}
+.download .btn-l{color:var(--on);font-weight:700}
 .download .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
-.download p{font-size:18px;margin-top:14px;color:#ede9fe}
+.download p{font-size:18px;margin-top:14px;color:var(--on)}
 .files{display:grid;gap:12px}
-.file{display:flex;align-items:center;gap:16px;background:#0b0e16;color:var(--ink);border-radius:14px;padding:18px 20px;text-decoration:none;border:1px solid transparent;transition:transform .12s,border-color .12s}
-.file:hover{transform:translateY(-2px);border-color:var(--cy)}
+.file{display:flex;align-items:center;gap:16px;background:var(--bg);color:var(--ink);border-radius:14px;padding:18px 20px;text-decoration:none;border:1px solid transparent;transition:transform .12s,border-color .12s}
+.file:hover{transform:translateY(-2px);border-color:var(--on)}
 .file svg{width:30px;height:30px;flex:none;stroke:var(--cy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .file b{display:block;font-size:18px}
 .file span{color:var(--mute);font-size:15px}
-.req{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:22px;font-size:15px;color:#ede9fe}
+.req{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:22px;font-size:15px;color:var(--on)}
 
 .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px}
 details{border-bottom:1px solid var(--line);padding:16px 0}
 summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
 summary::after{content:"+";color:var(--cy);font-size:22px;line-height:1}
 details[open] summary::after{content:"–"}
-details p{margin-top:10px;color:#c0c7da}
+details p{margin-top:10px;color:var(--soft)}
 
 footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;align-items:center}
@@ -161,7 +170,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top"><span class="mark">S</span><span>Soryna <em>Review</em></span></a>
+    <a class="logo" href="#top"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg><span>SORYNA <em>REVIEW</em></span></a>
     <div class="links">
       <a href="#fonctions">Fonctionnalités</a>
       <a href="#fonctionnement">Comment ça marche</a>
@@ -180,7 +189,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
       <div class="cta">
         <a class="btn dl" href="https://github.com/blayto35/soryna-review/releases/latest/download/SorynaReview-Setup.exe" id="dl-hero">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-          Télécharger pour Windows <small>v1.0.0</small>
+          Télécharger pour Windows <small>v1.1.0</small>
         </a>
         <a class="btn" href="#fonctionnement">Voir comment ça marche</a>
       </div>
@@ -194,9 +203,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     <div class="scene" aria-label="Aperçu de l'overlay Soryna Review au-dessus d'une partie">
       <svg class="bg" viewBox="0 0 800 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151a3a"/><stop offset="1" stop-color="#23305a"/></linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0e18"/><stop offset="1" stop-color="#1d2238"/></linearGradient>
           <linearGradient id="riv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fb6d4"/><stop offset="1" stop-color="#1b5f8f"/></linearGradient>
-          <linearGradient id="crys" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+          <linearGradient id="crys" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7ee8f7"/><stop offset="1" stop-color="#0e7f96"/></linearGradient>
           <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
         </defs>
         <rect width="800" height="550" fill="url(#sky)"/>
@@ -216,7 +225,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
           <path d="M600 360 H618 L628 450 H600Z" fill="#2a3150"/>
           <circle cx="600" cy="320" r="70" fill="url(#glow)"/>
           <path d="M600 280 L622 322 L600 362 L578 322Z" fill="url(#crys)"/>
-          <path d="M600 280 L578 322 L600 362Z" fill="#c4b5fd" opacity=".55"/>
+          <path d="M600 280 L578 322 L600 362Z" fill="#d9fbff" opacity=".5"/>
         </g>
         <g>
           <ellipse cx="120" cy="352" rx="40" ry="8" fill="#0b1220" opacity=".5"/>
@@ -279,7 +288,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     </div>
     <div>
       <div class="msg">
-        <div class="who"><span class="av">S</span><div><b>Soryna Review — Kayn0</b><div class="mute" style="font-size:14px">Ahri · Défaite · 30:34</div></div></div>
+        <div class="who"><span class="av"><svg  viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg></span><div><b>Soryna Review — Kayn0</b><div class="mute" style="font-size:14px">Ahri · Défaite · 30:34</div></div></div>
         <b>Les 3 points clés de la game :</b>
         <ol>
           <li><b>Wave</b> — 3 erreurs, dont 1 grave, surtout en early game (03:05, 06:42, 09:00).<em>→ Regarder l'état de la vague avant chaque back, roam ou trade.</em><span class="ex">Ex. à 06:42 : « roam bot en laissant 3 vagues »</span></li>
@@ -330,8 +339,8 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
       <div class="req">
         <span>Windows 10 ou 11 (64 bits)</span>
         <span>LoL en mode « Sans bordure »</span>
-        <span>Version 1.0.0</span>
-        <span><a href="https://github.com/blayto35/soryna-review/releases">Toutes les versions</a></span>
+        <span>Version 1.1.0</span>
+        <span><a class="btn-l" href="https://github.com/blayto35/soryna-review/releases">Toutes les versions</a></span>
       </div>
     </div>
     <div class="files">
@@ -356,8 +365,9 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top"><span class="mark">S</span><span>Soryna <em>Review</em></span></a>
-    <span>Soryna Review n'est ni affilié à Riot Games ni approuvé par Riot Games. League of Legends est une marque de Riot Games, Inc.</span>
+    <a class="logo" href="#top"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg><span>SORYNA <em>REVIEW</em></span></a>
+    <span class="sig">par <svg class="bmark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M18 8 H68 L82 22 V40 L74 48 L84 58 V80 L72 92 H18 Z M34 24 H62 L66 28 V36 L62 40 H34 Z M34 56 H64 L68 60 V72 L64 76 H34 Z"/></svg> <strong>BLAYTO</strong></span>
+    <span>Projet indépendant · Non affilié à Riot Games</span>
   </div>
 </footer>
 

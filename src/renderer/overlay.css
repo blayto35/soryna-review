@@ -1,12 +1,18 @@
+@font-face { font-family: "Chakra Petch"; font-weight: 600; font-display: swap; src: url("fonts/chakra-petch-600.woff2") format("woff2"); }
+@font-face { font-family: "Chakra Petch"; font-weight: 700; font-display: swap; src: url("fonts/chakra-petch-700.woff2") format("woff2"); }
+
+/* Charte Blayto · Soryna — accent Soryna Review : cyan */
 :root {
-  --bg: rgba(11, 14, 22, 0.9);
-  --bg-solid: rgba(13, 16, 26, 0.97);
-  --line: rgba(120, 132, 170, 0.28);
-  --text: #eef1f8;
-  --muted: #9aa3bd;
-  --accent: #8b5cf6;
-  --accent2: #22d3ee;
-  font-family: 'Segoe UI', 'Inter', system-ui, sans-serif;
+  --bg: #0b0b10e6;
+  --bg-solid: #0b0b10f7;
+  --line: #353545;
+  --text: #f3f2ee;
+  --muted: #9b9aa8;
+  --accent: #22d3ee;
+  --accent-soft: #22d3ee1f;
+  --on-accent: #0b0b10;
+  --display: "Chakra Petch", Inter, "Segoe UI", sans-serif;
+  font-family: Inter, ui-sans-serif, system-ui, "Segoe UI", sans-serif;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -24,34 +30,34 @@ button { font-family: inherit; color: var(--text); cursor: pointer; }
   margin: 1px; background: var(--bg); border: 1px solid var(--line); border-radius: 14px;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04); overflow: hidden;
 }
-body.editing #root { background: var(--bg-solid); border-color: rgba(139, 92, 246, .6); }
+body.editing #root { background: var(--bg-solid); border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
 
 /* ── Barre ── */
 .bar { display: flex; align-items: center; gap: 9px; padding: 9px 10px 8px 12px; -webkit-app-region: drag; }
 .bar button, .manual, .last, .confirm, .panel { -webkit-app-region: no-drag; }
 .dot { width: 9px; height: 9px; border-radius: 50%; background: #6b7280; flex: none; }
-.dot.s-live { background: #f59e0b; }
-.dot.s-live.running { background: #22c55e; box-shadow: 0 0 8px #22c55e; animation: pulse 2s infinite; }
-.dot.s-manual { background: #f59e0b; }
-.dot.s-manual.running { background: var(--accent2); box-shadow: 0 0 8px var(--accent2); }
+.dot.s-live { background: #ff8a1f; }
+.dot.s-live.running { background: #3ccf8e; box-shadow: 0 0 8px #3ccf8e; animation: pulse 2s infinite; }
+.dot.s-manual { background: #ff8a1f; }
+.dot.s-manual.running { background: var(--accent); box-shadow: 0 0 8px var(--accent); }
 @keyframes pulse { 50% { opacity: .45; } }
-.clock { font-size: 22px; font-weight: 700; letter-spacing: .5px; min-width: 66px; }
+.clock { font-family: var(--display); font-size: 24px; font-weight: 700; letter-spacing: 1px; min-width: 70px; font-variant-numeric: tabular-nums; }
 .bar-info { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
 .src { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .who { font-size: 11.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 120px; }
 .count {
   flex: none;
   min-width: 24px; height: 22px; padding: 0 7px; border-radius: 11px; display: grid; place-items: center;
-  background: rgba(139, 92, 246, .2); color: #c4b5fd; font-weight: 800; font-size: 12px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 800; font-size: 12px;
 }
 .btn-note {
   white-space: nowrap; flex: none;
   border: 0; border-radius: 8px; padding: 6px 10px; font-weight: 700; font-size: 12px;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  background: var(--accent); color: var(--on-accent);
 }
 .btn-note:hover { filter: brightness(1.12); }
 .btn-icon { flex: none; border: 1px solid var(--line); background: transparent; border-radius: 8px; width: 28px; height: 28px; font-size: 12px; }
-.btn-icon:hover { border-color: #ef4444; color: #ef4444; }
+.btn-icon:hover { border-color: #ff4d5e; color: #ff4d5e; }
 .btn-mini {
   border: 1px solid var(--line); background: rgba(255, 255, 255, .05); border-radius: 7px; padding: 3px 9px; font-size: 11.5px; font-weight: 600;
 }
@@ -61,7 +67,7 @@ body.editing #root { background: var(--bg-solid); border-color: rgba(139, 92, 24
 .manual { display: flex; align-items: center; gap: 6px; padding: 0 12px 8px; }
 .m-label { color: var(--muted); font-size: 11px; margin-left: 4px; }
 .m-input { width: 62px; background: rgba(0, 0, 0, .3); border: 1px solid var(--line); color: var(--text); border-radius: 6px; padding: 3px 6px; font-size: 12px; outline: none; }
-.m-input:focus { border-color: var(--accent2); }
+.m-input:focus { border-color: var(--accent); }
 .m-input.invalid { border-color: #ef4444; }
 
 .last { display: flex; align-items: center; gap: 7px; padding: 6px 12px; border-top: 1px solid var(--line); font-size: 12px; }
@@ -79,14 +85,14 @@ body.editing .hint, body.editing .last { display: none; }
 .panel { border-top: 1px solid var(--line); padding: 10px 12px 10px; }
 .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-weight: 700; }
 .time-adj { display: flex; align-items: center; gap: 6px; }
-.n-time { font-size: 16px; font-weight: 800; color: var(--accent2); min-width: 52px; text-align: center; }
+.n-time { font-family: var(--display); font-size: 17px; font-weight: 700; color: var(--accent); min-width: 52px; text-align: center; }
 .section { padding: 7px 8px 8px; border-radius: 10px; border: 1px solid transparent; margin-bottom: 5px; opacity: .6; transition: opacity .12s, border-color .12s; }
-.section.current { opacity: 1; border-color: rgba(139, 92, 246, .55); background: rgba(139, 92, 246, .07); }
+.section.current { opacity: 1; border-color: color-mix(in srgb, var(--accent) 55%, transparent); background: var(--accent-soft); }
 .section.done { opacity: .92; }
 .section.flash { animation: flash .5s 2; }
 @keyframes flash { 50% { border-color: #ef4444; background: rgba(239, 68, 68, .15); } }
 .label { font-size: 11px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin-bottom: 6px; font-weight: 700; }
-.label b { color: var(--accent2); margin-right: 3px; }
+.label b { color: var(--accent); margin-right: 3px; }
 .label .opt { text-transform: none; letter-spacing: 0; font-weight: 400; }
 .grid { display: grid; gap: 5px; }
 .grid-tags { grid-template-columns: 1fr 1fr; }

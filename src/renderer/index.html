@@ -11,36 +11,37 @@
   <section id="screen-mode" class="screen">
     <div class="mode-wrap">
       <div class="brand brand-lg">
-        <div class="brand-mark">S</div>
+        <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z" /></svg>
         <div>
-          <div class="brand-name">Soryna <span>Review</span></div>
+          <div class="brand-name">SORYNA <span>REVIEW</span></div>
           <div class="brand-sub">Coaching League of Legends</div>
         </div>
       </div>
       <h2 class="mode-title">Comment veux-tu coacher aujourd'hui ?</h2>
       <div class="mode-cards">
         <button class="mode-card" data-mode="solo">
-          <div class="mode-icon">👤</div>
+          <svg class="mode-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
           <div class="mode-name">Solo</div>
           <div class="mode-desc">Review d'un joueur. Les erreurs sont notées pour un seul élève.</div>
           <div class="mode-kbd">Touche <kbd>S</kbd></div>
         </button>
         <button class="mode-card" data-mode="team">
-          <div class="mode-icon">👥</div>
+          <svg class="mode-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.9 3.1-6 7-6s7 2.1 7 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.4.6 4 2.5 4 5.7"/></svg>
           <div class="mode-name">Équipe</div>
           <div class="mode-desc">Review des 5 joueurs. Chaque erreur est attribuée à un rôle ou à toute l'équipe.</div>
           <div class="mode-kbd">Touche <kbd>E</kbd></div>
         </button>
       </div>
     </div>
+    <footer class="mode-foot"><span class="signature">par <svg class="blayto-mark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M18 8 H68 L82 22 V40 L74 48 L84 58 V80 L72 92 H18 Z M34 24 H62 L66 28 V36 L62 40 H34 Z M34 56 H64 L68 60 V72 L64 76 H34 Z" /></svg> <strong>BLAYTO</strong></span><span>Projet indépendant · Non affilié à Riot Games</span></footer>
   </section>
 
   <!-- ─────────── Écran 2 : tableau de bord ─────────── -->
   <section id="screen-dash" class="screen hidden">
     <header class="topbar">
       <div class="brand">
-        <div class="brand-mark">S</div>
-        <div class="brand-name">Soryna <span>Review</span></div>
+        <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z" /></svg>
+        <div class="brand-name">SORYNA <span>REVIEW</span></div>
       </div>
       <button id="mode-pill" class="mode-pill" title="Changer de mode"></button>
       <div class="spacer"></div>
@@ -58,6 +59,7 @@
         </div>
         <input id="search" class="input" placeholder="Rechercher un élève, une équipe, un champion…" />
         <div id="history" class="history"></div>
+        <footer class="sidebar-foot"><span class="signature">par <svg class="blayto-mark" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M18 8 H68 L82 22 V40 L74 48 L84 58 V80 L72 92 H18 Z M34 24 H62 L66 28 V36 L62 40 H34 Z M34 56 H64 L68 60 V72 L64 76 H34 Z" /></svg> <strong>BLAYTO</strong></span><span id="app-version"></span></footer>
       </aside>
 
       <main id="detail" class="detail"></main>

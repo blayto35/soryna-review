@@ -337,7 +337,7 @@ function registerIpc() {
     gravities: GRAVITIES,
     roles: ROLES,
     hotkeys: HOTKEYS,
-    version: app.getVersion(),
+    version: require('../package.json').version,
     mode: appMode,
   }));
   ipcMain.handle('app:set-mode', (_e, mode) => {

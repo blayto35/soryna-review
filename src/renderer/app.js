@@ -22,6 +22,7 @@ init();
 
 async function init() {
   state.cfg = await api.getConfig();
+  document.getElementById('app-version').textContent = `v${state.cfg.version}`;
   tagById = Object.fromEntries(state.cfg.tags.map((t) => [t.id, t]));
   gravityByLevel = Object.fromEntries(state.cfg.gravities.map((g) => [g.level, g]));
   roleById = Object.fromEntries(state.cfg.roles.map((r) => [r.id, r]));

@@ -1,5 +1,7 @@
 # Soryna Review
 
+*par Blayto* — application de la gamme Soryna (charte commune dans [brand/](brand/), accent cyan `#22D3EE`).
+
 Outil de coaching League of Legends pour Windows : un overlay au-dessus de la game pour noter les erreurs avec le timing exact, puis un résumé en 3 points clés à envoyer aux élèves.
 
 ## Télécharger
