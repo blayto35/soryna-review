@@ -148,17 +148,26 @@ summary::after{content:"+";color:var(--cy);font-size:22px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{margin-top:10px;color:var(--soft)}
 
+.range{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.prod{display:flex;flex-direction:column;gap:10px;border-radius:18px;padding:26px;border:1px solid var(--line);background:var(--card);border-top:4px solid var(--c);text-decoration:none;transition:transform .12s}
+a.prod:hover{transform:translateY(-3px)}
+.prod svg{width:40px;height:40px;fill:var(--c)}
+.prod h3{font-size:24px}
+.prod h3 em{color:var(--c);font-style:normal}
+.prod p{color:var(--soft)}
+.prod .go{margin-top:auto;font-weight:700;color:var(--ink)}
+.prod.here{background:linear-gradient(180deg,#22d3ee14,var(--card) 60%)}
 footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;align-items:center}
 
 @media(max-width:900px){
   .hero .wrap,.duo,.download .wrap{grid-template-columns:minmax(0,1fr)}
-  .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feats,.range{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
   nav .links{display:none}
 }
 @media(max-width:600px){
-  .feats,.modes,.faq,.steps{grid-template-columns:minmax(0,1fr)}
+  .feats,.modes,.faq,.steps,.range{grid-template-columns:minmax(0,1fr)}
   nav .btn{margin-left:auto}
   .ov{width:82%}
   .scene{aspect-ratio:auto;height:440px}
@@ -327,6 +336,41 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
         </ul>
         <div class="roles"><span><b>0</b>Équipe</span><span><b>1</b>Top</span><span><b>2</b>Jungle</span><span><b>3</b>Mid</span><span><b>4</b>ADC</span><span><b>5</b>Support</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="gamme">
+  <div class="wrap">
+    <div class="head">
+      <h2>La gamme Soryna.</h2>
+      <p>Quatre outils de coaching, une même charte. Soryna Analyse te dit quels moments revoir, tu les notes avec Review pendant la VOD, et les reviews s'importent dans la fiche de l'élève avec Soryna Suivi.</p>
+    </div>
+    <div class="range">
+      <a class="prod" href="https://blayto35.github.io/soryna-team-builder/" style="--c:#8b7cff">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg>
+        <h3>Soryna <em>Draft</em></h3>
+        <p>Prépare la draft : compositions, rôles et profils de champions.</p>
+        <span class="go">Voir le site →</span>
+      </a>
+      <div class="prod here" style="--c:#22d3ee">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg>
+        <h3>Soryna <em>Review</em></h3>
+        <p>Note les erreurs au timing exact, en overlay pendant la game, et obtiens 3 points clés.</p>
+        <span class="go mute">Tu es ici</span>
+      </div>
+      <a class="prod" href="https://blayto35.github.io/soryna-suivi/" style="--c:#ff4fa3">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg>
+        <h3>Soryna <em>Suivi</em></h3>
+        <p>Suis chaque élève dans le temps : progression, séances, exercices et erreurs qui reviennent.</p>
+        <span class="go">Voir le site →</span>
+      </a>
+      <a class="prod" href="https://blayto35.github.io/soryna-analyse/" style="--c:#ff8a1f">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 8 H32 L18 22 V44 L30 56 H62 L66 60 V72 L62 76 H16 V92 H68 L82 78 V56 L68 42 H38 L34 38 V28 L38 24 H84 Z"/></svg>
+        <h3>Soryna <em>Analyse</em></h3>
+        <p>Analyse les parties via l'API Riot et classe les moments à revoir en priorité.</p>
+        <span class="go">Voir le site →</span>
+      </a>
     </div>
   </div>
 </section>
